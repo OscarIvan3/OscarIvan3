@@ -59,7 +59,6 @@
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| **Fluvek (Omnis Tech)** | Plataforma SaaS multi-empresa para la gestión automatizada de facturación, cuentas por pagar/cobrar y conciliación financiera | `TypeScript` `React` `Node.js` `Cloud` |
 | **Finis (FinanzaApp)** | Aplicación full-stack para el control de finanzas personales y del hogar con arquitectura híbrida de bases de datos | `Node.js` `TypeScript` `GraphQL` `MySQL` `MongoDB` `Docker` |
 | **Jarvis AI Assistant** | Asistente personal backend con enrutamiento inteligente de modelos de IA e historial persistente | `Python` `FastAPI` `Firebase` `LLMs` |
 | **[Trabajo Final de Sistemas Operativos](https://github.com/OscarIvan3/Proyecto-Finalt)** | Implementación y administración de servicios, redes y automatización en entornos Linux | `Linux` `Bash` `Git` |
